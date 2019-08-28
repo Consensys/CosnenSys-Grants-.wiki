@@ -10,9 +10,7 @@ ConsenSys Grants Hackathon Winners
 
 
 1. **[Truffle Proxy](https://devpost.com/software/truffle-proxy)** — Upgradeable smart contracts tooling for Truffle development
-
 2. **[Scholar Block](https://github.com/sstant/ScholarBlock)** — Decentralized scholarship database that supports scholarship creation and funding with ETH
-
 3. **[Projansky Contract ](https://github.com/visitinc/projansky-contract)** — The Projansky contract allow creators to benefit from rising resell values of their work after the initial sale
 
 ## Toronto -
