@@ -19,7 +19,7 @@ ConsenSys Grants Hackathon Winners
 
 1. **[ETH2FA](https://github.com/yaneshcode/Eth2FA )** - A tool for adding Two Factor Authentication to Ethereum transactions.
 2. **[Big Hero Rewards](www.bigheroes5.club)** -The Big Hero Rewards app gives HRO tokens to youth who complete educational workshops and activities approved by the rewards program, which can be exchanged at partner retailers for food, clothing, transportation tickets, entertainment (ex. movie passes) and more!
-3. **[Automatrade](https://github.com/coderrick/automatrade) ** - https://github.com/coderrick/automatrade
+3. **[Automatrade](https://github.com/coderrick/automatrade)** - https://github.com/coderrick/automatrade
 
 
 
