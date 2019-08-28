@@ -1,7 +1,9 @@
 ConsenSys Grants Hackathon Winners 
 
 ## Dublin -
-
+1. **[Solviz](https://github.com/obernardovieira/solviz)** - A visualization tool that makes Blockchain developers lives easier
+2. **[Autheneum](https://github.com/felipe-alarcon/Autheneum)** - Digital Asset Verification Tool Set for Non-Blockchain Users & Developers
+3. **[Aetherchain](https://github.com/mon7792/AetherChain)** - A solution to secure your future through Smart Meter
 
 
 ## NYC- 
@@ -9,9 +11,9 @@ ConsenSys Grants Hackathon Winners
 
 1. **[Truffle Proxy](https://devpost.com/software/truffle-proxy)** — Upgradeable smart contracts tooling for Truffle development
 
-2. [Scholar Block](https://github.com/sstant/ScholarBlock) — Decentralized scholarship database that supports scholarship creation and funding with ETH
+2. **[Scholar Block](https://github.com/sstant/ScholarBlock)** — Decentralized scholarship database that supports scholarship creation and funding with ETH
 
-3. [Projansky Contract ](https://github.com/visitinc/projansky-contract) — The Projansky contract allow creators to benefit from rising resell values of their work after the initial sale
+3. **[Projansky Contract ](https://github.com/visitinc/projansky-contract)** — The Projansky contract allow creators to benefit from rising resell values of their work after the initial sale
 
 ## Toronto -
 
