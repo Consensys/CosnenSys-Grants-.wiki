@@ -20,4 +20,12 @@ ConsenSys Grants Hackathon Winners
 3. **[Automatrade](https://github.com/coderrick/automatrade)** - https://github.com/coderrick/automatrade
 
 
+## EthBerlin -
 
+**Social Impact Challenge**: Transit 1,000 Euros
+
+**Security Challenge**: You. 1,000 Euros
+
+**Infrastructure Challenge**: Bearrowing at 1,000 EUR
+
+**Usability & Dev Tooling Challenge**: D-Lamp and D-ost wallet at 1,000 EUR each
